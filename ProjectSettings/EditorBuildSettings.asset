@@ -6,23 +6,35 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Title.unity
-    guid: ddaf619e6fb796a4198dd36536b69262
+    path: Assets/Scenes_v2/Title.unity
+    guid: a77a90bec3d406347b8536b000d78c78
   - enabled: 1
-    path: Assets/Scenes/Prologue.unity
-    guid: fc7a6850a24b59047aa23299c15335a6
+    path: Assets/Scenes_v2/Prologue.unity
+    guid: ea70b342f8d488c47bae65bc13ac6aaf
   - enabled: 1
-    path: Assets/Scenes/Stage1.unity
-    guid: 850100f514cf1184987a42349887b33f
+    path: Assets/Scenes_v2/Stage1.unity
+    guid: c61c37974f6d2d54caaf5369b24d912a
   - enabled: 1
-    path: Assets/Scenes/Cut_2.unity
-    guid: 1347254e64216f34180d18f8fa457e1e
+    path: Assets/Scenes_v2/Cut_2.unity
+    guid: ccbaffeea8eca1948b0cdc3d6b4f9d01
+  - enabled: 0
+    path: Assets/Scenes_v2/Stage2.unity
+    guid: 93defa6a76a53c144b595e0d9abb4091
   - enabled: 1
-    path: Assets/Scenes/Stage2.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes_v2/Stage3.unity
+    guid: d1aa5dd8452c847409d3ec3db3e91c1c
   - enabled: 1
-    path: Assets/Scenes/Ending.unity
-    guid: 0bd24cfe77a1d9e40a18294c71ffefbd
+    path: Assets/Scenes_v2/Stage4.unity
+    guid: 5d53045bc9292294a88130ba11e38ad5
+  - enabled: 1
+    path: Assets/Scenes_v2/Cut_3.unity
+    guid: 84e6cced20c71344cba27b198975d09c
+  - enabled: 1
+    path: Assets/Scenes_v2/Stage5.unity
+    guid: 2ed24ecb641d6e7468508cfdca60edf9
+  - enabled: 1
+    path: Assets/Scenes_v2/Ending.unity
+    guid: a19fd914c905bcf40a1123d5960de11b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

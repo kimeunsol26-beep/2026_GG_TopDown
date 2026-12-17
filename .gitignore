@@ -107,3 +107,7 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 개인 백업 폴더 (깃허브에 올리지 않음)
+/_Backup/
+/_Backup.meta

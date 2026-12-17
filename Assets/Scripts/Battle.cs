@@ -7,6 +7,7 @@ public class Battle : MonoBehaviour
     public Sprite picture;
     public int hp = 5;
     public int attack = 2;
+    public string weak = ""; // 약점: 불, 빛, 물 중 하나
     public UnityEvent onWin;
     public BattleScreen screen;
     private float restTimer = 0f;

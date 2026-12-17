@@ -49,7 +49,8 @@ public class DialogueBox : MonoBehaviour
         nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
         Sprite face = current.lines[index].portrait;   
-        portraitImage.sprite = face;   
+        portraitImage.sprite = face;
+        portraitImage.enabled = face != null;
         bool last = index == current.lines.Length - 1;
         if (last && current.choice1 != "") { ShowChoices(); }
     }
@@ -57,7 +58,12 @@ public class DialogueBox : MonoBehaviour
     {
         index += 1;
         if (index < current.lines.Length) { ShowLine(); }
-        else { Close(); }
+        else
+        {
+            Talk ended = current;
+            Close();
+            ended.onEnd.Invoke();
+        }
     }
     void ShowChoices()
     {
